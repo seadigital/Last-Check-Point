@@ -1,1 +1,1 @@
-# Last-Check-Point
+I feel ready to take this next step because the bootcamp gave me not only technical skills like [JavaScript/React/Node.js/etc.] but also problem-solving, teamwork, and project-building experience. I’m confident I can apply what I’ve learned to real-world challenges and keep growing in my career# Last-Check-Point.
